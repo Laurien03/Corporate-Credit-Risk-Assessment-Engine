@@ -13,7 +13,7 @@ class BankruptcyDatasetLoader:
         self.X_test = None
 
     def load_dataset(self):
-        self.data_frame = pd.read_csv("data-1.csv")
+        self.data_frame = pd.read_csv("bankruptcy_dataset.csv")
         return self.data_frame
 
     def split_features_target(self):
