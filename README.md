@@ -98,7 +98,7 @@ Report Generation
 ### Home Screen
 
 <p align="center">
-<img src="home_page.png" width="900">
+<img src="screenshots/home_page.png" width="900">
 </p>
 
 ---
@@ -106,7 +106,7 @@ Report Generation
 ## Financial Questionnaire
 
 <p align="center">
-<img src="questionnaire.png" width="900">
+<img src="screenshots/questionnaire.png" width="900">
 </p>
 
 ---
@@ -114,7 +114,7 @@ Report Generation
 ## Submission Confirmation
 
 <p align="center">
-<img src="submission.png" width="900">
+<img src="screenshots/submission.png" width="900">
 </p>
 
 ---
